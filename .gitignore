@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+env/
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Data & notebooks
+data/
+notebooks/
+
+# VS Code & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Ignore extra folders (keep repo minimal)
+api/
+app/
+configs/
+models/
+scripts/
+src/
+tests/
+ui/
+COPILOT_STATUS.md
+
+setup.py

@@ -1,0 +1,10 @@
+{
+  "telemetry": [
+    {
+      "voltage": 3.7,
+      "current": 1.2,
+      "temperature": 35,
+      "soc": 80
+    }
+  ]
+}

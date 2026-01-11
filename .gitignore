@@ -1,46 +1,90 @@
-# Python
+####################################
+# ROOT-LEVEL RULES
+####################################
+
+# Ignore root src (backend not tracked)
+/src/
+
+####################################
+# FRONTEND (React)
+####################################
+
+# Allow frontend source code
+!frontend/src/
+!frontend/src/**
+
+# Ignore frontend build artifacts
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.cache/
+
+# Frontend env files
+frontend/.env
+frontend/.env.*
+
+####################################
+# PYTHON
+####################################
+
 __pycache__/
 *.pyc
 .pytest_cache/
 .venv/
 env/
+venv/
 
-# Node / React
-node_modules/
-dist/
-build/
+####################################
+# DATABASES
+####################################
 
-# Databases
 *.db
 *.sqlite
 *.sqlite3
 
-# Environment variables
+####################################
+# ENVIRONMENT VARIABLES
+####################################
+
 .env
 .env.*
 
-# Data & notebooks
+####################################
+# DATA & NOTEBOOKS
+####################################
+
 data/
 notebooks/
 
-# VS Code & OS
+####################################
+# OS & EDITORS
+####################################
+
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-# Logs
+####################################
+# LOGS & TEMP
+####################################
+
 *.log
+*.tmp
+.cache/
 
-# Ignore extra folders (keep repo minimal)
-api/
-app/
-configs/
-models/
-scripts/
-src/
-tests/
-ui/
+####################################
+# OPTIONAL PROJECT FILES
+####################################
+
 COPILOT_STATUS.md
-
 setup.py
+
+ui/
+tests/
+scripts/
+node_modules/
+models/
+configs/
+app/
+api/
